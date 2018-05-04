@@ -18,5 +18,3 @@ Here is an overview of ED Recon's main features:
   * list the most recently sighted outlaws / enemies
   * see the last known location of an outlaw / enemy.
  * and more!
-
-See [the readme](https://github.com/lekeno/edr/blob/master/README.md) for more information.
