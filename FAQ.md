@@ -64,8 +64,5 @@ No. EDR has no interest in the content of text comms. It would also be a lot of 
 No. It doesn't include the configuration info (e.g. API keys, hosts).
 
 # Known bugs
-## The overlay stays on top when I switch away from Elite.
-This is a known issue with [EDMC Overlay](https://github.com/inorton/EDMCOverlay). The author is aware of it. In the meantime, switch back to Elite and wait until the overlay disappear.
-
 ## The audio cue stutters when multiple warnings are sent at once.
 The audio cue implementation is a bit simplistic. It shouldn’t occur too often though.
